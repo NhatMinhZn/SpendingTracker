@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137355900067",
+    "project_id": "spendingtracker-d6ee7",
+    "storage_bucket": "spendingtracker-d6ee7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137355900067:android:36b7be4c906a443464bb16",
+        "android_client_info": {
+          "package_name": "com.example.spendingtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiu7BIrIqcB1XcJ0bG0FV6NcYYELRGWR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

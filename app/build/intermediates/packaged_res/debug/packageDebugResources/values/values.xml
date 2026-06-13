@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#D82D8B</color>
+    <color name="background">#F5F6FA</color>
+    <color name="black">#000000</color>
+    <color name="brand_indigo">#5D5FEF</color>
+    <color name="brand_pink">#D82D8B</color>
+    <color name="brand_purple">#7B2FF7</color>
+    <color name="chip_bg">#F0F2FF</color>
+    <color name="divider">#EEF0F4</color>
+    <color name="expense_red">#FF647C</color>
+    <color name="icon_bg_amber">#FFF8E6</color>
+    <color name="icon_bg_blue">#E8F0FE</color>
+    <color name="icon_bg_green">#E6FBF3</color>
+    <color name="icon_bg_pink">#FDE8F4</color>
+    <color name="icon_bg_purple">#F0EBFF</color>
+    <color name="income_green">#00C48C</color>
+    <color name="nav_selected">#D82D8B</color>
+    <color name="primary">#FFFFFF</color>
+    <color name="purple_200">#CE93D8</color>
+    <color name="purple_500">#7B2FF7</color>
+    <color name="purple_700">#5D5FEF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_dark">#1A1A2E</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00897B</color>
+    <color name="text_on_gradient">#FFFFFF</color>
+    <color name="text_primary">#16213E</color>
+    <color name="text_secondary">#8A94A6</color>
+    <color name="warning_amber">#FFB800</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Chi Tiêu</string>
+    <string name="gcm_defaultSenderId" translatable="false">137355900067</string>
+    <string name="google_api_key" translatable="false">AIzaSyCiu7BIrIqcB1XcJ0bG0FV6NcYYELRGWR8</string>
+    <string name="google_app_id" translatable="false">1:137355900067:android:36b7be4c906a443464bb16</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCiu7BIrIqcB1XcJ0bG0FV6NcYYELRGWR8</string>
+    <string name="google_storage_bucket" translatable="false">spendingtracker-d6ee7.firebasestorage.app</string>
+    <string name="project_id" translatable="false">spendingtracker-d6ee7</string>
+    <style name="BottomNavStyle" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/white</item>
+        <item name="itemIconTint">@color/nav_color_selector</item>
+        <item name="itemTextColor">@color/nav_color_selector</item>
+    </style>
+    <style name="ChipStyle" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="rippleColor">@color/brand_pink</item>
+    </style>
+    <style name="Theme.SpendingTracker" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand_pink</item>
+        <item name="colorPrimaryVariant">@color/brand_purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/brand_indigo</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="chipStyle">@style/ChipStyle</item>
+        <item name="bottomNavigationStyle">@style/BottomNavStyle</item>
+    </style>
+    <style name="Theme.SpendingTracker.Transparent" parent="Theme.SpendingTracker">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/gradient_ai"
+        android:orientation="vertical"
+        android:paddingTop="52dp"
+        android:paddingBottom="24dp"
+        android:paddingHorizontal="24dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="44dp" android:layout_height="44dp"
+                android:background="@drawable/bg_quick_action" android:gravity="center"
+                android:layout_marginEnd="12dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🤖" android:textSize="22sp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="AI Tài chính" android:textColor="@color/white"
+                    android:textSize="18sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Powered by Gemini" android:textColor="#CCffffff" android:textSize="12sp"/>
+            </LinearLayout>
+
+            <TextView android:id="@+id/btn_analyze_all" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="Phân tích 📈"
+                android:textColor="@color/white" android:textSize="13sp"
+                android:background="@drawable/bg_quick_action" android:padding="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Quick suggestions row -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingVertical="12dp">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:paddingHorizontal="16dp">
+
+            <TextView android:id="@+id/chip_analyze"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:text="📊 Phân tích tháng này" android:gravity="center"
+                android:textSize="13sp" android:textColor="@color/brand_purple"
+                android:background="@drawable/bg_card_rounded" android:backgroundTint="@color/icon_bg_purple"
+                android:paddingHorizontal="14dp" android:layout_marginEnd="8dp"/>
+
+            <TextView android:id="@+id/chip_save"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:text="💰 Gợi ý tiết kiệm" android:gravity="center"
+                android:textSize="13sp" android:textColor="@color/income_green"
+                android:background="@drawable/bg_card_rounded" android:backgroundTint="@color/icon_bg_green"
+                android:paddingHorizontal="14dp" android:layout_marginEnd="8dp"/>
+
+            <TextView android:id="@+id/chip_overspend"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:text="⚠️ Chi tiêu vượt mức" android:gravity="center"
+                android:textSize="13sp" android:textColor="@color/brand_pink"
+                android:background="@drawable/bg_card_rounded" android:backgroundTint="@color/icon_bg_pink"
+                android:paddingHorizontal="14dp" android:layout_marginEnd="8dp"/>
+
+            <TextView android:id="@+id/chip_forecast"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:text="🔮 Dự báo cuối tháng" android:gravity="center"
+                android:textSize="13sp" android:textColor="@color/brand_indigo"
+                android:background="@drawable/bg_card_rounded" android:backgroundTint="@color/icon_bg_blue"
+                android:paddingHorizontal="14dp"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Chat messages -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_chat"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingVertical="8dp"
+        android:paddingHorizontal="16dp"/>
+
+    <!-- Loading indicator -->
+    <LinearLayout android:id="@+id/layout_typing" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:orientation="horizontal"
+        android:padding="12dp" android:gravity="center_vertical" android:visibility="gone"
+        android:paddingHorizontal="24dp">
+        <ProgressBar android:layout_width="20dp" android:layout_height="20dp"
+            android:indeterminateTint="@color/brand_purple"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="  AI đang phân tích..." android:textColor="@color/text_secondary"
+            android:textSize="13sp"/>
+    </LinearLayout>
+
+    <!-- Input bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/white"
+        android:padding="12dp"
+        android:gravity="center_vertical"
+        android:elevation="8dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/et_chat_input"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:hint="Hỏi gì về tài chính của bạn..."
+            android:textSize="14sp"
+            android:background="@drawable/bg_card_rounded"
+            android:backgroundTint="@color/chip_bg"
+            android:paddingHorizontal="16dp"
+            android:imeOptions="actionSend"
+            android:inputType="textImeMultiLine"/>
+
+        <LinearLayout
+            android:id="@+id/btn_send"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/circle_bg"
+            android:backgroundTint="@color/brand_pink"
+            android:gravity="center"
+            android:layout_marginStart="8dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="➤" android:textColor="@color/white" android:textSize="16sp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

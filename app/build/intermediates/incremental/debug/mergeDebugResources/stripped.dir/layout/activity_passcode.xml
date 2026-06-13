@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_header"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/tv_passcode_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nhập mã PIN"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="60dp"/>
+
+    <TextView
+        android:id="@+id/tv_passcode_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Xác nhận danh tính để tiếp tục"
+        android:textColor="#CCffffff"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- PIN dots -->
+    <LinearLayout
+        android:id="@+id/layout_dots"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="48dp">
+
+        <View android:id="@+id/dot1" android:layout_width="16dp" android:layout_height="16dp"
+            android:background="@drawable/bg_dot_empty" android:layout_margin="10dp"/>
+        <View android:id="@+id/dot2" android:layout_width="16dp" android:layout_height="16dp"
+            android:background="@drawable/bg_dot_empty" android:layout_margin="10dp"/>
+        <View android:id="@+id/dot3" android:layout_width="16dp" android:layout_height="16dp"
+            android:background="@drawable/bg_dot_empty" android:layout_margin="10dp"/>
+        <View android:id="@+id/dot4" android:layout_width="16dp" android:layout_height="16dp"
+            android:background="@drawable/bg_dot_empty" android:layout_margin="10dp"/>
+        <View android:id="@+id/dot5" android:layout_width="16dp" android:layout_height="16dp"
+            android:background="@drawable/bg_dot_empty" android:layout_margin="10dp"/>
+        <View android:id="@+id/dot6" android:layout_width="16dp" android:layout_height="16dp"
+            android:background="@drawable/bg_dot_empty" android:layout_margin="10dp"/>
+    </LinearLayout>
+
+    <!-- Numpad -->
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="4">
+
+        <Button android:id="@+id/btn1" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="1" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn2" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="2" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn3" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="3" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn4" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="4" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn5" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="5" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn6" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="6" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn7" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="7" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn8" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="8" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn9" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="9" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+
+        <!-- Biometric -->
+        <Button android:id="@+id/btn_biometric" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="👆" android:textSize="28sp"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn0" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="0" android:textSize="24sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+        <Button android:id="@+id/btn_delete" android:layout_width="80dp" android:layout_height="80dp"
+            android:text="⌫" android:textSize="22sp" android:textColor="@color/white"
+            android:background="@drawable/bg_keypad_btn" android:layout_margin="8dp"/>
+    </GridLayout>
+
+    <TextView
+        android:id="@+id/tv_use_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dùng mật khẩu thay thế"
+        android:textColor="#CCffffff"
+        android:textSize="13sp"
+        android:paddingVertical="16dp"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

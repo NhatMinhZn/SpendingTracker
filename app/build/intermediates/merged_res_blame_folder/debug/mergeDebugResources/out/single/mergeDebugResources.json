@@ -1,0 +1,190 @@
+[
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_fragment_profile.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_activity_login.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_fragment_ai_insights.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/fragment_ai_insights.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_bg_card_rounded.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/bg_card_rounded.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_activity_budget_settings.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_budget_settings.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/menu_detail_menu.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/menu/detail_menu.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_bg_bubble_user.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/bg_bubble_user.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_custom_progress_bar.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/custom_progress_bar.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_activity_register.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_activity_passcode.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_passcode.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_item_expense.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/xml_file_paths.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_bg_bubble_ai.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/bg_bubble_ai.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/color_nav_color_selector.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/color/nav_color_selector.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_gradient_header.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/gradient_header.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_gradient_ai.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/gradient_ai.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_fragment_home.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_item_chat_ai.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_chat_ai.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_item_category_stat.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_category_stat.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_fragment_stats.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/fragment_stats.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_rounded_image_bg.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/rounded_image_bg.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_bg_quick_action.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/bg_quick_action.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_bg_keypad_btn.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/bg_keypad_btn.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_circle_bg.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/circle_bg.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_item_chat_user.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_chat_user.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_activity_detail.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_dialog_edit_name.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/dialog_edit_name.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_item_jar.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_jar.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_bg_tab_selected.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/bg_tab_selected.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_activity_add_expense.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_activity_main.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_bg_dot_empty.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/bg_dot_empty.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_bg_dot_filled.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/bg_dot_filled.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/layout_item_budget_setting.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_budget_setting.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-debug-58:/drawable_ic_avatar_placeholder.xml.flat",
+        "source": "com.example.spendingtracker.app-main-60:/drawable/ic_avatar_placeholder.xml"
+    }
+]

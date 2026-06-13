@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="130dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="10dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="0dp"
+    app:cardBackgroundColor="@color/background">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="12dp">
+
+        <LinearLayout android:layout_width="36dp" android:layout_height="36dp"
+            android:background="@drawable/circle_bg" android:backgroundTint="@color/icon_bg_amber"
+            android:gravity="center" android:layout_marginBottom="8dp">
+            <TextView android:id="@+id/tv_jar_emoji"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🏺" android:textSize="18sp"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tv_jar_name"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/text_primary" android:textSize="12sp" android:textStyle="bold"
+            android:maxLines="1" android:ellipsize="end"/>
+
+        <ProgressBar android:id="@+id/pb_jar"
+            android:layout_width="match_parent" android:layout_height="5dp"
+            style="@android:style/Widget.ProgressBar.Horizontal"
+            android:progressDrawable="@drawable/custom_progress_bar"
+            android:max="100" android:progress="0" android:layout_marginTop="6dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="4dp">
+            <TextView android:id="@+id/tv_jar_spent"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:textColor="@color/expense_red"
+                android:textSize="10sp"/>
+            <TextView android:id="@+id/tv_jar_limit"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_secondary" android:textSize="10sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

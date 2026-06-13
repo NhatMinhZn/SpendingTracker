@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Top gradient banner -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="220dp"
+            android:background="@drawable/gradient_header"
+            android:gravity="center" android:orientation="vertical">
+
+            <LinearLayout android:layout_width="72dp" android:layout_height="72dp"
+                android:background="@drawable/circle_bg" android:backgroundTint="#33FFFFFF"
+                android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="💰" android:textSize="34sp"/>
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Chi Tiêu" android:textColor="@color/white"
+                android:textSize="26sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Quản lý tài chính thông minh"
+                android:textColor="#CCffffff" android:textSize="13sp" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Form -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="28dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Đăng nhập" android:textSize="22sp" android:textStyle="bold"
+                android:textColor="@color/text_primary" android:layout_marginBottom="24dp"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Email" app:boxCornerRadiusTopStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusBottomEnd="12dp">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etEmail" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textEmailAddress"
+                    android:imeOptions="actionNext"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:hint="Mật khẩu" app:passwordToggleEnabled="true"
+                android:layout_marginTop="12dp" app:boxCornerRadiusTopStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusBottomEnd="12dp">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etPassword" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textPassword"
+                    android:imeOptions="actionDone"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView android:id="@+id/tvForgotPassword"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Quên mật khẩu?" android:textColor="@color/brand_pink"
+                android:layout_gravity="end" android:padding="4dp"
+                android:layout_marginTop="6dp" android:layout_marginBottom="24dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogin" android:layout_width="match_parent"
+                android:layout_height="52dp" android:text="Đăng nhập"
+                android:textSize="16sp" android:backgroundTint="@color/brand_pink"
+                style="@style/Widget.MaterialComponents.Button"
+                app:cornerRadius="12dp"/>
+
+            <ProgressBar android:id="@+id/progressBar"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:visibility="gone" android:layout_gravity="center"
+                android:layout_marginTop="12dp"/>
+
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_gravity="center"
+                android:layout_marginTop="28dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Chưa có tài khoản? " android:textColor="@color/text_secondary"/>
+                <TextView android:id="@+id/tvRegister"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Đăng ký ngay" android:textColor="@color/brand_pink"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

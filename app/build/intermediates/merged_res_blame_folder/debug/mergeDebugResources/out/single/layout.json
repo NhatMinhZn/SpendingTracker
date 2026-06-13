@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/fragment_home.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/activity_login.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/dialog_edit_name.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/dialog_edit_name.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/activity_detail.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/item_budget_setting.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_budget_setting.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/item_chat_user.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_chat_user.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/activity_add_expense.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/item_category_stat.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_category_stat.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/activity_main.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/fragment_profile.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/activity_passcode.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_passcode.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/activity_register.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/item_jar.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_jar.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/fragment_ai_insights.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/fragment_ai_insights.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/activity_budget_settings.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/activity_budget_settings.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/fragment_stats.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/fragment_stats.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/item_expense.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.spendingtracker.app-mergeDebugResources-57:/layout/item_chat_ai.xml",
+        "source": "com.example.spendingtracker.app-main-60:/layout/item_chat_ai.xml"
+    }
+]

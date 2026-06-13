@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- === PRIMARY BRAND (MoMo-inspired pink/purple) === -->
+    <color name="brand_pink">#D82D8B</color>
+    <color name="brand_purple">#7B2FF7</color>
+    <color name="brand_indigo">#5D5FEF</color>
+
+    <!-- === BACKGROUNDS === -->
+    <color name="background">#F5F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_dark">#1A1A2E</color>
+
+    <!-- === TEXT === -->
+    <color name="text_primary">#16213E</color>
+    <color name="text_secondary">#8A94A6</color>
+    <color name="text_on_gradient">#FFFFFF</color>
+
+    <!-- === SEMANTIC === -->
+    <color name="income_green">#00C48C</color>
+    <color name="expense_red">#FF647C</color>
+    <color name="warning_amber">#FFB800</color>
+
+    <!-- === UI ELEMENTS === -->
+    <color name="divider">#EEF0F4</color>
+    <color name="chip_bg">#F0F2FF</color>
+    <color name="icon_bg_pink">#FDE8F4</color>
+    <color name="icon_bg_green">#E6FBF3</color>
+    <color name="icon_bg_blue">#E8F0FE</color>
+    <color name="icon_bg_amber">#FFF8E6</color>
+    <color name="icon_bg_purple">#F0EBFF</color>
+    <color name="nav_selected">#D82D8B</color>
+
+    <!-- === LEGACY (keep for compat) === -->
+    <color name="accent">#D82D8B</color>
+    <color name="primary">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="purple_200">#CE93D8</color>
+    <color name="purple_500">#7B2FF7</color>
+    <color name="purple_700">#5D5FEF</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="teal_700">#00897B</color>
+</resources>
